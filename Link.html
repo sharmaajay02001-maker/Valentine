@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Be My Valentine 💖</title>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      text-align: center;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      max-width: 400px;
+    }
+
+    h1 {
+      color: #ff4d6d;
+      margin-bottom: 30px;
+    }
+
+    button {
+      font-size: 18px;
+      padding: 12px 30px;
+      margin: 10px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background-color: #ccc;
+      color: #333;
+    }
+
+    #message {
+      margin-top: 25px;
+      font-size: 18px;
+      color: #ff4d6d;
+      min-height: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Will you be my Wife? 💘</h1>
+    <button class="yes" onclick="yesClicked()">Yes</button>
+    <button class="no" onclick="noClicked()">No</button>
+    <div id="message"></div>
+  </div>
+
+  <script>
+    function noClicked() {
+      document.getElementById("message").innerText =
+        "Are you crazy??? click on 'Yes' 😌💕";
+    }
+
+    function yesClicked() {
+      document.querySelector(".card").innerHTML = `
+        <h1>🥰💖</h1>
+        <p style="font-size:20px; color:#ff4d6d;">
+          I knew you love me a lot,<br>
+          you would never click on "No" 😘
+        </p>
+      `;
+    }
+  </script>
+</body>
+</html>
